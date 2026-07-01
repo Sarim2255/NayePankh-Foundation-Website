@@ -38,4 +38,4 @@ NayePankh-Foundation/
 
 ## Author
 
-Developed as part of a final-year BCA/MCA internship assignment.
+Developed as part of internship assignment.
